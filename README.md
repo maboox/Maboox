@@ -1,141 +1,74 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Maboox&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Local-first%20apps%20%C2%B7%20Privacy%20by%20default%20%C2%B7%20English%20%2B%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C&descAlignY=58&descSize=18" width="100%"/>
-
-<a href="https://github.com/maboox">
-  <img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=Building+calm%2C+private%2C+local-first+tools;Android+%C2%B7+Windows+%C2%B7+Web+%C2%B7+Browser+extensions;%D8%B3%D8%A7%D8%AE%D8%AA+%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C+%D8%AF%D9%88%D8%B2%D8%A8%D8%A7%D9%86%D9%87+%D9%88+%D8%AE%D8%B5%D9%88%D8%B5%DB%8C" alt="Typing SVG" />
-</a>
+<a href="https://github.com/maboox"><img src="./assets/header.svg" width="100%" alt="Maboox"/></a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=maboox&label=Profile%20views&color=7F5AF0&style=flat-square" alt="profile views" />
-<img src="https://img.shields.io/github/followers/maboox?label=Followers&style=flat-square&color=2CB67D" alt="followers" />
+<a href="https://github.com/maboox"><img src="./assets/btn-github.svg" height="56" alt="Follow on GitHub"/></a>
+<a href="https://maboox.github.io/"><img src="./assets/btn-site.svg" height="56" alt="maboox.com"/></a>
 
-</div>
+<a href="https://github.com/maboox">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=B69CFF&center=true&vCenter=true&width=720&lines=Building+calm%2C+private%2C+local-first+tools;Android+%E2%80%A2+Windows+%E2%80%A2+Web+%E2%80%A2+Extensions+%E2%80%A2+Bots;Your+data+stays+on+your+device." alt="typing"/>
+</a>
 
----
+<img src="./assets/divider.svg" width="100%"/>
 
-### 👋 About me · درباره من
+<img src="./assets/sec-about.svg" width="80%" alt="About me"/>
 
-```yaml
-name: Maboox
-focus:  [local-first apps, privacy, bilingual UX (EN / فارسی), RTL done right]
-builds: [Android apps, Windows desktop tools, web apps, browser extensions, Telegram bots]
-motto:  "Your data stays on your device."
-```
+<img src="./assets/about.svg" width="100%" alt="About"/>
 
-- 🔒 I build tools that work **offline and privately**, no accounts, no tracking.
-- 🌍 Almost everything I make ships in **English + فارسی** with proper RTL support.
-- 🎵 From music studios to calendars, file converters to live TV, I like useful things that feel calm.
+<img src="./assets/sec-stack.svg" width="80%" alt="Tech stack"/>
 
----
+<br/><br/>
 
-### 🛠️ Tech stack
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,cs,dotnet,python,qt,flutter,dart&perline=8" height="58" alt="stack 1"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,vite,html,css,nodejs,electron&perline=8" height="58" alt="stack 2"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=godot,supabase,firebase,git,github,vscode,figma,linux&perline=8" height="58" alt="stack 3"/>
 
-<div align="center">
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,cs,dotnet,python,qt,js,ts,react,vite,html,css,nodejs,electron,flutter,dart,godot,supabase,git,vscode&perline=10" alt="skills" />
+<img src="./assets/sec-projects.svg" width="80%" alt="Featured projects"/>
 
-</div>
+<a href="https://github.com/maboox/ShamsiCal"><img src="./assets/card-shamsical.svg" width="49%" alt="ShamsiCal"/></a>
+<a href="https://github.com/maboox/BeatBloom"><img src="./assets/card-beatbloom.svg" width="49%" alt="BeatBloom"/></a>
+<a href="https://github.com/maboox/HandyLime"><img src="./assets/card-handylime.svg" width="49%" alt="HandyLime"/></a>
+<a href="https://github.com/maboox/TvDesk"><img src="./assets/card-tvdesk.svg" width="49%" alt="TvDesk"/></a>
+<a href="https://github.com/maboox/bookit"><img src="./assets/card-bookit.svg" width="49%" alt="bookit"/></a>
+<a href="https://github.com/maboox/SonicQrChrome"><img src="./assets/card-sonicqr.svg" width="49%" alt="SonicQrChrome"/></a>
 
----
+<br/>
 
-### 🚀 Featured projects
+<a href="https://maboox.github.io/BeatBloom/"><img src="./assets/btn-beatbloom.svg" height="56" alt="Try BeatBloom live"/></a>
+<a href="https://github.com/maboox/HandyLime/releases/latest"><img src="./assets/btn-handylime.svg" height="56" alt="Download HandyLime"/></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br/><br/>
 
-#### 📅 [ShamsiCal](https://github.com/maboox/ShamsiCal)
-Independent Jalali desktop widgets: calendar, quotes, notes and RSS.
-<br/>ویجت‌های تقویم شمسی دسکتاپ
+<img src="./assets/sec-stats.svg" width="80%" alt="GitHub stats"/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
+<br/><br/>
 
-</td>
-<td width="50%" valign="top">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=maboox&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=18&bg_color=30,7F5AF0,0B0A18&title_color=FFFFFF&text_color=D9D2FF&icon_color=2CB67D&ring_color=FF6AD5" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maboox&layout=compact&langs_count=8&hide_border=true&border_radius=18&bg_color=30,2CB67D,0B0A18&title_color=FFFFFF&text_color=D9D2FF" alt="top languages"/>
 
-#### 🎹 [BeatBloom](https://github.com/maboox/BeatBloom)
-A private, local-first browser music studio. Beats, instruments, voice, samples and WAV export.
-<br/>[▶ Try it live](https://maboox.github.io/BeatBloom/)
+<img src="https://streak-stats.demolab.com?user=maboox&hide_border=true&border_radius=18&background=30,7F5AF0,0B0A18&ring=FF6AD5&fire=FF6AD5&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=B69CFF&sideLabels=D9D2FF&dates=9A8FD0&stroke=7F5AF0" alt="streak"/>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Web Audio](https://img.shields.io/badge/Web%20Audio-7F5AF0?style=flat-square)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=maboox&bg_color=0B0A18&color=B69CFF&line=7F5AF0&point=FF6AD5&area=true&area_color=7F5AF0&hide_border=true&radius=18" width="100%" alt="activity graph"/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<img src="./assets/sec-contrib.svg" width="80%" alt="3D contributions"/>
 
-#### 🍋 [HandyLime](https://github.com/maboox/HandyLime)
-A local-first Windows file converter and editor with a drag wheel and visual tools.
-<br/>تبدیل و ویرایش محلی فایل‌ها در ویندوز
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white)
+<img src="./dist/snake-dark.svg" width="100%" alt="contribution snake"/>
 
-</td>
-<td width="50%" valign="top">
+<img src="./assets/divider.svg" width="100%"/>
 
-#### 📺 [TvDesk](https://github.com/maboox/TvDesk)
-Live TV, IPTV and video wallpaper for Windows.
-<br/>تلویزیون زنده روی دسکتاپ
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![LibVLC](https://img.shields.io/badge/LibVLC-FF8800?style=flat-square&logo=vlcmediaplayer&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📖 [bookit](https://github.com/maboox/bookit)
-A calm bilingual web reader with offline articles, highlights and notes.
-<br/>کتابخانهٔ محلی برای مطالعه و یادداشت‌برداری
-
-![Chrome](https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔊 [SonicQrChrome](https://github.com/maboox/SonicQrChrome)
-Short text hidden inside voice recordings, with encryption and a violet UI.
-<br/>متن کوتاه داخل صدا، رمزنگاری‌شده
-
-![Chrome](https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white) ![Web Audio](https://img.shields.io/badge/Web%20Audio-7F5AF0?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-#### 📄 [pagestodoc](https://github.com/maboox/pagestodoc)
-Local Apple Pages to Word batch converter. Persian/English UI, private processing, organized ZIP output.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LibreOffice](https://img.shields.io/badge/LibreOffice-18A303?style=flat-square&logo=libreoffice&logoColor=white)
-
-</td>
-</tr>
-</table>
-
----
-
-### 📊 GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=maboox&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=7F5AF0&icon_color=2CB67D" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maboox&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F5AF0&langs_count=8" alt="top languages" />
-
-<img src="https://streak-stats.demolab.com?user=maboox&theme=tokyonight&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=7F5AF0" alt="streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=maboox&bg_color=0D1117&color=7F5AF0&line=2CB67D&point=ffffff&area=true&hide_border=true" width="100%" alt="activity graph" />
-
-</div>
-
----
-
-<div align="center">
+<img src="https://komarev.com/ghpvc/?username=maboox&label=PROFILE%20VIEWS&color=7F5AF0&style=for-the-badge" alt="views"/>
+<img src="https://img.shields.io/github/followers/maboox?label=FOLLOWERS&style=for-the-badge&color=2CB67D&logo=github" alt="followers"/>
 
 **Thanks for stopping by · ممنون که سر زدی** 💜
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,50:FF6AD5,100:7F5AF0&height=120&section=footer" width="100%"/>
 
 </div>

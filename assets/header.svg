@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.55"/>
+  </filter>
+  <filter id="blur40"><feGaussianBlur stdDeviation="40"/></filter>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7F5AF0"/><stop offset=".5" stop-color="#FF6AD5"/><stop offset="1" stop-color="#2CB67D"/>
+  </linearGradient>
+  <linearGradient id="brandH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7F5AF0"/><stop offset=".5" stop-color="#FF6AD5"/><stop offset="1" stop-color="#2CB67D"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".04"/><stop offset="1" stop-color="#ffffff" stop-opacity=".02"/>
+  </linearGradient>
+  <linearGradient id="bgdark" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#16112B"/><stop offset="1" stop-color="#0B1220"/>
+  </linearGradient>
+  <linearGradient id="txt" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#E9DDFF"/><stop offset="1" stop-color="#B69CFF"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1.5 0" dur="4s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0A18" stop-opacity="1"/><stop offset="1" stop-color="#0B0A18" stop-opacity="0"/></linearGradient>
+  <clipPath id="r"><rect width="1200" height="360" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+  <rect width="1200" height="360" fill="#0B0A18"/>
+  <circle cx="230" cy="90" r="190" fill="#7F5AF0" opacity=".55" filter="url(#blur40)">
+    <animate attributeName="cx" values="230;320;230" dur="12s" repeatCount="indefinite"/></circle>
+  <circle cx="980" cy="110" r="180" fill="#2CB67D" opacity=".40" filter="url(#blur40)">
+    <animate attributeName="cy" values="110;60;110" dur="10s" repeatCount="indefinite"/></circle>
+  <circle cx="640" cy="330" r="200" fill="#FF6AD5" opacity=".30" filter="url(#blur40)">
+    <animate attributeName="r" values="200;240;200" dur="9s" repeatCount="indefinite"/></circle>
+  <g stroke="#7F5AF0" stroke-opacity=".35" stroke-width="1.2"><line x1="600.0" y1="250" x2="-940.0" y2="360" /><line x1="600.0" y1="250" x2="-830.0" y2="360" /><line x1="600.0" y1="250" x2="-720.0" y2="360" /><line x1="600.0" y1="250" x2="-610.0" y2="360" /><line x1="600.0" y1="250" x2="-500.0" y2="360" /><line x1="600.0" y1="250" x2="-390.0" y2="360" /><line x1="600.0" y1="250" x2="-280.0" y2="360" /><line x1="600.0" y1="250" x2="-170.0" y2="360" /><line x1="600.0" y1="250" x2="-60.0" y2="360" /><line x1="600.0" y1="250" x2="50.0" y2="360" /><line x1="600.0" y1="250" x2="160.0" y2="360" /><line x1="600.0" y1="250" x2="270.0" y2="360" /><line x1="600.0" y1="250" x2="380.0" y2="360" /><line x1="600.0" y1="250" x2="490.0" y2="360" /><line x1="600.0" y1="250" x2="600.0" y2="360" /><line x1="600.0" y1="250" x2="710.0" y2="360" /><line x1="600.0" y1="250" x2="820.0" y2="360" /><line x1="600.0" y1="250" x2="930.0" y2="360" /><line x1="600.0" y1="250" x2="1040.0" y2="360" /><line x1="600.0" y1="250" x2="1150.0" y2="360" /><line x1="600.0" y1="250" x2="1260.0" y2="360" /><line x1="600.0" y1="250" x2="1370.0" y2="360" /><line x1="600.0" y1="250" x2="1480.0" y2="360" /><line x1="600.0" y1="250" x2="1590.0" y2="360" /><line x1="600.0" y1="250" x2="1700.0" y2="360" /><line x1="600.0" y1="250" x2="1810.0" y2="360" /><line x1="600.0" y1="250" x2="1920.0" y2="360" /><line x1="600.0" y1="250" x2="2030.0" y2="360" /><line x1="600.0" y1="250" x2="2140.0" y2="360" /><line x1="0" y1="250.0" x2="1200" y2="250.0" /><line x1="0" y1="255.8" x2="1200" y2="255.8" /><line x1="0" y1="264.2" x2="1200" y2="264.2" /><line x1="0" y1="276.4" x2="1200" y2="276.4" /><line x1="0" y1="294.1" x2="1200" y2="294.1" /><line x1="0" y1="319.7" x2="1200" y2="319.7" /><line x1="0" y1="356.9" x2="1200" y2="356.9" /></g>
+  <rect y="248" width="1200" height="40" fill="url(#fade)"/>
+  <line x1="0" y1="250" x2="1200" y2="250" stroke="url(#brandH)" stroke-width="2" filter="url(#softglow)"/>
+  <g opacity=".9"><text x="600" y="180" dx="7.2" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#24164f">MABOOX</text><text x="600" y="179" dx="6.6" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#2a1a5e">MABOOX</text><text x="600" y="178" dx="6.0" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#24164f">MABOOX</text><text x="600" y="177" dx="5.4" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#2a1a5e">MABOOX</text><text x="600" y="176" dx="4.8" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#24164f">MABOOX</text><text x="600" y="175" dx="4.2" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#2a1a5e">MABOOX</text><text x="600" y="174" dx="3.6" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#24164f">MABOOX</text><text x="600" y="173" dx="3.0" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#2a1a5e">MABOOX</text><text x="600" y="172" dx="2.4" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#24164f">MABOOX</text><text x="600" y="171" dx="1.8" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#2a1a5e">MABOOX</text><text x="600" y="170" dx="1.2" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#24164f">MABOOX</text><text x="600" y="169" dx="0.6" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="#2a1a5e">MABOOX</text></g>
+  <text x="600" y="168" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="url(#txt)" filter="url(#glow)">MABOOX</text>
+  <text x="600" y="168" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="10" fill="url(#shine)" opacity=".55">MABOOX</text>
+  <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20" text-anchor="middle">
+    <rect x="330" y="200" width="540" height="40" rx="20" fill="#ffffff" fill-opacity=".08" stroke="url(#brandH)" stroke-width="1.5"/>
+    <text x="600" y="227" fill="#ECE6FF" letter-spacing="2">LOCAL-FIRST  ·  PRIVACY BY DEFAULT  ·  BILINGUAL</text>
+  </g>
+  <g fill="#fff">
+    <circle cx="120" cy="60" r="1.6" opacity=".8"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="40" r="1.2" opacity=".6"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="50" r="1.8" opacity=".7"><animate attributeName="opacity" values=".3;1;.3" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1100" cy="210" r="1.4" opacity=".6"><animate attributeName="opacity" values="1;.3;1" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="70" cy="220" r="1.3" opacity=".6"><animate attributeName="opacity" values=".2;.9;.2" dur="5s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="357" rx="27" fill="none" stroke="url(#brand)" stroke-width="3" opacity=".8"/>
+</g>
+</svg>
