@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70">
+<text x="10" y="40" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#6D4AFF" letter-spacing="1">03</text>
+<text x="44" y="41" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-.4" fill="#0B0B0E">Activity</text>
+<text x="169" y="40" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#62626E">Contributions over the last year</text>
+<rect x="10" y="60" width="1180" height="1" fill="#E4E4E9"/>
+</svg>

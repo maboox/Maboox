@@ -1,0 +1,24 @@
+[
+  {
+    "type": "normal",
+    "fileName": "maboox-dark.svg",
+    "backgroundColor": "#0B0B0E",
+    "foregroundColor": "#EDEDF0",
+    "strongColor": "#A78BFA",
+    "weakColor": "#5A5A66",
+    "radarColor": "#A78BFA",
+    "growingAnimation": true,
+    "contribColors": ["#1A1A20", "#2C2552", "#463A8C", "#6B5BD0", "#A78BFA"]
+  },
+  {
+    "type": "normal",
+    "fileName": "maboox-light.svg",
+    "backgroundColor": "#FFFFFF",
+    "foregroundColor": "#0B0B0E",
+    "strongColor": "#6D4AFF",
+    "weakColor": "#9A9AA6",
+    "radarColor": "#6D4AFF",
+    "growingAnimation": true,
+    "contribColors": ["#EDEDF2", "#D6CCFF", "#AE99FF", "#8566FF", "#5A35F0"]
+  }
+]

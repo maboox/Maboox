@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#1B1B2E" flood-opacity="0.08"/><feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#1B1B2E" flood-opacity=".10"/></filter><filter id="tsh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#1B1B2E" flood-opacity="0.08"/><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1B1B2E" flood-opacity=".10"/></filter>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#3B82F6" stop-opacity=".72"/></linearGradient>
+<linearGradient id="tilehl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="wash" cx="0" cy="0" r=".7"><stop offset="0" stop-color="#3B82F6" stop-opacity=".06"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="8" y="6" width="584" height="198" rx="16"/></clipPath>
+</defs>
+<rect x="8" y="6" width="584" height="198" rx="16" fill="#FFFFFF" filter="url(#sh)"/>
+<g clip-path="url(#c)"><rect x="8" y="6" width="584" height="198" fill="url(#wash)"/></g>
+<rect x="8.5" y="6.5" width="583" height="197" rx="15.5" fill="none" stroke="#E4E4E9"/>
+<rect x="40" y="6.5" width="520" height="1" fill="#FFFFFF" opacity=".9"/>
+<rect x="34" y="32" width="46" height="46" rx="12" fill="url(#tile)" filter="url(#tsh)"/>
+<rect x="34" y="32" width="46" height="46" rx="12" fill="url(#tilehl)"/>
+<rect x="34.5" y="32.5" width="45" height="45" rx="11.5" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<text x="57" y="62" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#fff" letter-spacing="-.5">Ws</text>
+<text x="96" y="52" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-.4" fill="#0B0B0E">WhistleSong</text>
+<text x="97" y="72" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#9A9AA6">WEB APP</text>
+<text x="564" y="56" text-anchor="end" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#9A9AA6">↗</text>
+<text x="34" y="116" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#62626E">Turn any song into a whistled cover, entirely</text><text x="34" y="139" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#62626E">in your browser. Music never leaves your device.</text>
+<rect x="34" y="158" width="532" height="1" fill="#E4E4E9"/>
+<text x="34" y="184" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#9A9AA6">TypeScript  ·  Web Audio  ·  Workers</text>
+</svg>

@@ -1,74 +1,48 @@
 <div align="center">
 
-<a href="https://github.com/maboox"><img src="./assets/header.svg" width="100%" alt="Maboox"/></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img src="./assets/hero-dark.svg" alt="Maboox — calm, private software for everyday desks" width="100%"></picture>
 
-<br/>
-
-<a href="https://github.com/maboox"><img src="./assets/btn-github.svg" height="56" alt="Follow on GitHub"/></a>
-<a href="https://maboox.github.io/"><img src="./assets/btn-site.svg" height="56" alt="maboox.com"/></a>
-
-<a href="https://github.com/maboox">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=B69CFF&center=true&vCenter=true&width=720&lines=Building+calm%2C+private%2C+local-first+tools;Android+%E2%80%A2+Windows+%E2%80%A2+Web+%E2%80%A2+Extensions+%E2%80%A2+Bots;Your+data+stays+on+your+device." alt="typing"/>
-</a>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<img src="./assets/sec-about.svg" width="80%" alt="About me"/>
-
-<img src="./assets/about.svg" width="100%" alt="About"/>
-
-<img src="./assets/sec-stack.svg" width="80%" alt="Tech stack"/>
+<a href="https://github.com/maboox?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-follow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-follow-light.svg"><img src="./assets/btn-follow-dark.svg" alt="Follow on GitHub" height="52"></picture></a>
+<a href="https://maboox.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-site-light.svg"><img src="./assets/btn-site-dark.svg" alt="maboox.com" height="52"></picture></a>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,cs,dotnet,python,qt,flutter,dart&perline=8" height="58" alt="stack 1"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=js,ts,react,vite,html,css,nodejs,electron&perline=8" height="58" alt="stack 2"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=godot,supabase,firebase,git,github,vscode,figma,linux&perline=8" height="58" alt="stack 3"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-work-light.svg"><img src="./assets/sec-work-dark.svg" alt="Selected work" width="100%"></picture>
+
+<a href="https://github.com/maboox/desklive"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-desklive-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-desklive-light.svg"><img src="./assets/card-desklive-dark.svg" alt="Desklive" width="49%"></picture></a>
+<a href="https://github.com/maboox/paintwo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-paintwo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-paintwo-light.svg"><img src="./assets/card-paintwo-dark.svg" alt="Paintwo" width="49%"></picture></a>
+<a href="https://github.com/maboox/BeatBloom"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-beatbloom-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-beatbloom-light.svg"><img src="./assets/card-beatbloom-dark.svg" alt="BeatBloom" width="49%"></picture></a>
+<a href="https://github.com/maboox/HandyLime"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-handylime-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-handylime-light.svg"><img src="./assets/card-handylime-dark.svg" alt="HandyLime" width="49%"></picture></a>
+<a href="https://github.com/maboox/ShamsiCal"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-shamsical-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-shamsical-light.svg"><img src="./assets/card-shamsical-dark.svg" alt="ShamsiCal" width="49%"></picture></a>
+<a href="https://github.com/maboox/TvDesk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tvdesk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-tvdesk-light.svg"><img src="./assets/card-tvdesk-dark.svg" alt="TvDesk" width="49%"></picture></a>
+<a href="https://github.com/maboox/whistlesong"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-whistlesong-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-whistlesong-light.svg"><img src="./assets/card-whistlesong-dark.svg" alt="WhistleSong" width="49%"></picture></a>
+<a href="https://github.com/maboox/bookit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bookit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-bookit-light.svg"><img src="./assets/card-bookit-dark.svg" alt="bookit" width="49%"></picture></a>
+<a href="https://github.com/maboox/SonicQrChrome"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sonicqr-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-sonicqr-light.svg"><img src="./assets/card-sonicqr-dark.svg" alt="SonicQrChrome" width="49%"></picture></a>
+<a href="https://github.com/maboox/pagestodoc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pagestodoc-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-pagestodoc-light.svg"><img src="./assets/card-pagestodoc-dark.svg" alt="pagestodoc" width="49%"></picture></a>
+
+<a href="https://maboox.github.io/paintwo/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-paintwo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-paintwo-light.svg"><img src="./assets/btn-paintwo-dark.svg" alt="Play Paintwo" height="52"></picture></a>
+<a href="https://github.com/maboox/desklive/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-desklive-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-desklive-light.svg"><img src="./assets/btn-desklive-dark.svg" alt="Download Desklive" height="52"></picture></a>
+<a href="https://maboox.github.io/BeatBloom/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-beatbloom-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-beatbloom-light.svg"><img src="./assets/btn-beatbloom-dark.svg" alt="Open BeatBloom" height="52"></picture></a>
 
 <br/><br/>
 
-<img src="./assets/sec-projects.svg" width="80%" alt="Featured projects"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg"><img src="./assets/sec-stack-dark.svg" alt="Stack" width="100%"></picture>
 
-<a href="https://github.com/maboox/ShamsiCal"><img src="./assets/card-shamsical.svg" width="49%" alt="ShamsiCal"/></a>
-<a href="https://github.com/maboox/BeatBloom"><img src="./assets/card-beatbloom.svg" width="49%" alt="BeatBloom"/></a>
-<a href="https://github.com/maboox/HandyLime"><img src="./assets/card-handylime.svg" width="49%" alt="HandyLime"/></a>
-<a href="https://github.com/maboox/TvDesk"><img src="./assets/card-tvdesk.svg" width="49%" alt="TvDesk"/></a>
-<a href="https://github.com/maboox/bookit"><img src="./assets/card-bookit.svg" width="49%" alt="bookit"/></a>
-<a href="https://github.com/maboox/SonicQrChrome"><img src="./assets/card-sonicqr.svg" width="49%" alt="SonicQrChrome"/></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg"><img src="./assets/stack-dark.svg" alt="Languages, platforms and tooling" width="100%"></picture>
+
+<br/><br/>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-activity-light.svg"><img src="./assets/sec-activity-dark.svg" alt="Activity" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/maboox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/maboox-light.svg"><img src="./profile-3d-contrib/maboox-dark.svg" alt="3D contribution calendar" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=maboox&show_icons=true&count_private=true&include_all_commits=true&border_radius=16&bg_color=111115&border_color=24242B&title_color=EDEDF0&text_color=8E8E9A&icon_color=A78BFA&ring_color=A78BFA"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=maboox&show_icons=true&count_private=true&include_all_commits=true&border_radius=16&bg_color=FFFFFF&border_color=E4E4E9&title_color=0B0B0E&text_color=62626E&icon_color=6D4AFF&ring_color=6D4AFF"><img src="https://github-readme-stats.vercel.app/api?username=maboox&show_icons=true&count_private=true&include_all_commits=true&border_radius=16&bg_color=111115&border_color=24242B&title_color=EDEDF0&text_color=8E8E9A&icon_color=A78BFA&ring_color=A78BFA" alt="GitHub stats" height="165"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=maboox&layout=compact&langs_count=8&border_radius=16&bg_color=111115&border_color=24242B&title_color=EDEDF0&text_color=8E8E9A"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=maboox&layout=compact&langs_count=8&border_radius=16&bg_color=FFFFFF&border_color=E4E4E9&title_color=0B0B0E&text_color=62626E"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maboox&layout=compact&langs_count=8&border_radius=16&bg_color=111115&border_color=24242B&title_color=EDEDF0&text_color=8E8E9A" alt="Top languages" height="165"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=maboox&border_radius=16&background=111115&stroke=24242B&ring=A78BFA&fire=A78BFA&currStreakNum=EDEDF0&sideNums=EDEDF0&currStreakLabel=A78BFA&sideLabels=8E8E9A&dates=5A5A66&border=24242B"><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=maboox&border_radius=16&background=FFFFFF&stroke=E4E4E9&ring=6D4AFF&fire=6D4AFF&currStreakNum=0B0B0E&sideNums=0B0B0E&currStreakLabel=6D4AFF&sideLabels=62626E&dates=9A9AA6&border=E4E4E9"><img src="https://streak-stats.demolab.com?user=maboox&border_radius=16&background=111115&stroke=24242B&ring=A78BFA&fire=A78BFA&currStreakNum=EDEDF0&sideNums=EDEDF0&currStreakLabel=A78BFA&sideLabels=8E8E9A&dates=5A5A66&border=24242B" alt="Contribution streak" width="100%"></picture>
 
 <br/>
 
-<a href="https://maboox.github.io/BeatBloom/"><img src="./assets/btn-beatbloom.svg" height="56" alt="Try BeatBloom live"/></a>
-<a href="https://github.com/maboox/HandyLime/releases/latest"><img src="./assets/btn-handylime.svg" height="56" alt="Download HandyLime"/></a>
-
-<br/><br/>
-
-<img src="./assets/sec-stats.svg" width="80%" alt="GitHub stats"/>
-
-<br/><br/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=maboox&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=18&bg_color=30,7F5AF0,0B0A18&title_color=FFFFFF&text_color=D9D2FF&icon_color=2CB67D&ring_color=FF6AD5" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maboox&layout=compact&langs_count=8&hide_border=true&border_radius=18&bg_color=30,2CB67D,0B0A18&title_color=FFFFFF&text_color=D9D2FF" alt="top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=maboox&hide_border=true&border_radius=18&background=30,7F5AF0,0B0A18&ring=FF6AD5&fire=FF6AD5&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=B69CFF&sideLabels=D9D2FF&dates=9A8FD0&stroke=7F5AF0" alt="streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=maboox&bg_color=0B0A18&color=B69CFF&line=7F5AF0&point=FF6AD5&area=true&area_color=7F5AF0&hide_border=true&radius=18" width="100%" alt="activity graph"/>
-
-<img src="./assets/sec-contrib.svg" width="80%" alt="3D contributions"/>
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
-
-<img src="./dist/snake-dark.svg" width="100%" alt="contribution snake"/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<img src="https://komarev.com/ghpvc/?username=maboox&label=PROFILE%20VIEWS&color=7F5AF0&style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/github/followers/maboox?label=FOLLOWERS&style=for-the-badge&color=2CB67D&logo=github" alt="followers"/>
-
-**Thanks for stopping by · ممنون که سر زدی** 💜
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,50:FF6AD5,100:7F5AF0&height=120&section=footer" width="100%"/>
+<sub>Built with care in English and فارسی · Every app here runs locally and respects your privacy.</sub>
 
 </div>

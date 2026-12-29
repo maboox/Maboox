@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.40"/><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity=".5"/></filter>
+  <filter id="sh0" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.40"/><feDropShadow dx="0" dy="6" stdDeviation="16" flood-color="#000000" flood-opacity=".5"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity=".07"/></pattern>
+  <radialGradient id="mask-g" cx=".78" cy=".35" r=".6"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+  <mask id="m"><rect width="1200" height="340" fill="url(#mask-g)"/></mask>
+  <radialGradient id="light" cx=".82" cy="0" r=".55"><stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#A78BFA" stop-opacity=".35"/></linearGradient>
+  <linearGradient id="hltop" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect x="8" y="4" width="1184" height="320" rx="20"/></clipPath>
+</defs>
+<rect x="8" y="4" width="1184" height="320" rx="20" fill="#111115" filter="url(#sh0)"/>
+<g clip-path="url(#c)">
+  <rect width="1200" height="340" fill="url(#dots)" mask="url(#m)"/>
+  <rect width="1200" height="340" fill="url(#light)"/>
+  <g transform="translate(820,150) skewY(-12)"><rect width="280" height="150" rx="14" fill="#16161B" stroke="#24242B" stroke-width="1" opacity="1" filter="url(#sh)"/><rect x="1" y="1" width="278" height="148" rx="13" fill="none" stroke="#FFFFFF" stroke-opacity=".06"/><circle cx="18" cy="18" r="4" fill="#5A5A66" opacity=".6"/><circle cx="32" cy="18" r="4" fill="#5A5A66" opacity=".4"/><circle cx="46" cy="18" r="4" fill="#5A5A66" opacity=".25"/><rect x="18" y="62" width="220" height="7" rx="3.5" fill="#8E8E9A" opacity=".22"/><rect x="18" y="82" width="176" height="7" rx="3.5" fill="#8E8E9A" opacity=".22"/><rect x="18" y="102" width="132" height="7" rx="3.5" fill="#8E8E9A" opacity=".22"/></g>
+  <g transform="translate(780,110) skewY(-12)"><rect width="280" height="150" rx="14" fill="#16161B" stroke="#24242B" stroke-width="1" opacity="1" filter="url(#sh)"/><rect x="1" y="1" width="278" height="148" rx="13" fill="none" stroke="#FFFFFF" stroke-opacity=".06"/><circle cx="18" cy="18" r="4" fill="#5A5A66" opacity=".6"/><circle cx="32" cy="18" r="4" fill="#5A5A66" opacity=".4"/><circle cx="46" cy="18" r="4" fill="#5A5A66" opacity=".25"/><rect x="18" y="62" width="220" height="7" rx="3.5" fill="#8E8E9A" opacity=".22"/><rect x="18" y="82" width="176" height="7" rx="3.5" fill="#8E8E9A" opacity=".22"/><rect x="18" y="102" width="132" height="7" rx="3.5" fill="#8E8E9A" opacity=".22"/></g>
+  <g transform="translate(740,70) skewY(-12)"><rect width="280" height="150" rx="14" fill="#111115" stroke="#24242B" stroke-width="1" opacity="1" filter="url(#sh)"/><rect x="1" y="1" width="278" height="148" rx="13" fill="none" stroke="#FFFFFF" stroke-opacity=".06"/><circle cx="18" cy="18" r="4" fill="#5A5A66" opacity=".6"/><circle cx="32" cy="18" r="4" fill="#5A5A66" opacity=".4"/><circle cx="46" cy="18" r="4" fill="#5A5A66" opacity=".25"/><rect x="18" y="40" width="118" height="10" rx="5" fill="url(#acc)"/><rect x="18" y="62" width="220" height="7" rx="3.5" fill="#8E8E9A" opacity=".22"/><rect x="18" y="82" width="176" height="7" rx="3.5" fill="#8E8E9A" opacity=".22"/><rect x="18" y="102" width="132" height="7" rx="3.5" fill="#8E8E9A" opacity=".22"/></g>
+</g>
+<rect x="8.5" y="4.5" width="1183" height="319" rx="19.5" fill="none" stroke="#24242B"/>
+<rect x="200" y="4.5" width="800" height="1" fill="url(#hltop)"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <rect x="64" y="58" width="9" height="9" rx="2" fill="#A78BFA"/>
+  <text x="84" y="67" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#8E8E9A">MABOOX  /  INDEPENDENT DEVELOPER</text>
+  <text x="62" y="138" font-size="52" font-weight="800" letter-spacing="-1.6" fill="#EDEDF0">Calm, private software</text>
+  <text x="62" y="198" font-size="52" font-weight="800" letter-spacing="-1.6" fill="#EDEDF0">for everyday <tspan fill="#A78BFA">desks.</tspan></text>
+  <text x="64" y="246" font-size="18" fill="#8E8E9A">Windows, Android, web and browser apps. Local-first, no tracking.</text>
+  <text x="64" y="280" font-family="Vazirmatn, 'Segoe UI', Tahoma, 'Noto Sans Arabic', sans-serif" font-size="16" fill="#5A5A66">نرم‌افزارهای آرام، خصوصی و دوزبانه</text>
+</g>
+</svg>

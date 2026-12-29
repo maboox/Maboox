@@ -1,4 +1,4 @@
-name: Profile art (3D contributions + snake)
+name: Profile 3D contributions
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile-art.yml"]
+    paths: [".github/workflows/profile-art.yml", ".github/profile-3d-settings.json"]
 
 permissions:
   contents: write
@@ -22,18 +22,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-
-      - name: Contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#FF6AD5&color_dots=#161b22,#2e1f66,#4c35b0,#7F5AF0,#2CB67D
+          SETTING_JSON: .github/profile-3d-settings.json
 
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A profile-3d-contrib dist
-          git commit -m "🎨 Update profile art" || exit 0
+          git add -A profile-3d-contrib
+          git commit -m "Update 3D contributions" || exit 0
           git push

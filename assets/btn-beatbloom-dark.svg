@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="52" viewBox="0 0 194 52">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.40"/><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity=".5"/></filter>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="4" y="3" width="186" height="42" rx="10" fill="#141419" stroke="#24242B" filter="url(#sh)"/>
+<rect x="4" y="3" width="186" height="42" rx="10" fill="url(#g)"/>
+<rect x="5" y="4" width="184" height="1" rx=".5" fill="#fff" opacity=".06"/>
+<text x="97.0" y="29.5" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#EDEDF0">Open BeatBloom  ↗</text>
+</svg>
